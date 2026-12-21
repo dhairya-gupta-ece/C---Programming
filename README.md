@@ -4,6 +4,7 @@ I am a first-year Electronics and Communication Engineering undergraduate at III
 Topics Covered
 
 C Fundamentals
+
 Data Types and Operators
 Conditional Statements
 Loops
